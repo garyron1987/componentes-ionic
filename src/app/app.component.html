@@ -1,3 +1,43 @@
+
 <ion-app>
-  <ion-router-outlet></ion-router-outlet>
+
+  <ion-menu
+    side="start"
+    menuId="first"
+    contentId="main">
+
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title>Menú</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content>
+      <ion-list>
+
+        @for (c of (componentes | async) ?? []; track c.redirectTo) {
+
+          <ion-menu-toggle>
+            <ion-item [routerLink]="c.redirectTo" detail>
+
+              <ion-icon
+                [name]="c.icon"
+                slot="start"
+                color="primary">
+              </ion-icon>
+
+              {{ c.name }}
+
+            </ion-item>
+          </ion-menu-toggle>
+
+        }
+
+      </ion-list>
+    </ion-content>
+
+  </ion-menu>
+
+  <ion-router-outlet id="main"></ion-router-outlet>
+
 </ion-app>
