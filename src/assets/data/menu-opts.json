@@ -10,9 +10,11 @@
     "name": "Alert",
     "redirectTo": "/alert"
   },
-  {
-    "icon": "create-outline",
-    "name": "Input",
-    "redirectTo": "/input"
-  }
+
+{
+  "icon": "school-outline",
+  "name": "Registro de Curso",
+  "redirectTo": "/input"
+}
+
 ]

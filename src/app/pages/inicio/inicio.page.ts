@@ -18,7 +18,8 @@ import { addIcons } from 'ionicons';
 import {
   listOutline,
   alertCircleOutline,
-  createOutline
+  createOutline,
+  schoolOutline
 } from 'ionicons/icons';
 import type { Observable } from 'rxjs';
 
@@ -55,7 +56,9 @@ export class InicioPage {
     addIcons({
       listOutline,
       alertCircleOutline,
-      createOutline
+      createOutline,
+      schoolOutline
+      
     });
   }
 }
